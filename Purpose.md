@@ -174,7 +174,7 @@ Verify payment status before showing activities
 
 ## 6. Supabase Database Structure
 
-## Tables
+### Tables
 
 1. users table
 
