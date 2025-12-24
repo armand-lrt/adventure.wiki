@@ -172,7 +172,7 @@ Redirect user to results page
 Verify payment status before showing activities
 
 
-## Supabase Database Structure
+## 6. Supabase Database Structure
 
 ## Tables
 
