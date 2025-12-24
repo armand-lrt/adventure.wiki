@@ -1,7 +1,7 @@
 # Adventure is near
-### working title
+That's a working title
 
-A straightforward mobile webpage for adventure services targeted at people on a city-trip.
+Description: A straightforward mobile webpage for adventure services targeted at people on a city-trip.
 
 ## 1. Required pages
 
