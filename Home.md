@@ -75,7 +75,6 @@ This significantly affects recommendations
 10. Pace Preference - Packed schedule/Balanced/Leisurely with downtime
 11. Previously Visited? - First time/Been
 12. Weather Preference - Indoor/Outdoor/Mix/No preference 
-13. Time of Day - Morning person/Afternoon/Evening/Night owl/Flexible
 
 
 ## 4. Best Way to Present Activities
